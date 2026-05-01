@@ -96,5 +96,5 @@ This script is the core analytical engine for the paper. It reads the raw iterat
 ---
 
 ## 📝 License & Contact
-* **Data Availability:** Anonymized data will be made available upon acceptance of the manuscript.
+* **License:** MIT
 * **Contact:** Currently anonymized.
