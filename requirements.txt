@@ -1,0 +1,8 @@
+pandas>=3.0.2
+numpy>=2.4.4
+matplotlib>=3.10.9
+seaborn
+statannotations
+pingouin
+itertools
+textblob>=0.20.0
